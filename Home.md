@@ -17,3 +17,5 @@ How it works?
 Basically the client downloads the project, installs the dependencies, assets and creates a server with auto update for you.
 
 ![](http://i.imgur.com/8D35QeR.png)
+
+To see how each example works, look at the list in the side menu. 🙃
