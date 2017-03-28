@@ -51,3 +51,10 @@ __Menu__
 __Main__
 
 ![](http://i.imgur.com/ZWF2OcX.png)
+
+__Run this model__
+
+```bin
+$ pkframe init -p basic
+```
+
