@@ -122,3 +122,10 @@ Screens
 ![](https://camo.githubusercontent.com/3d7f030cdfd35e2d70f3f064c49cd6547542f819/687474703a2f2f692e696d6775722e636f6d2f5379766a3245672e706e67)
 
 *(hey kiddo you want get some drugs?)*
+
+__Run this model__
+
+```bin
+$ pkframe init -p layers
+```
+
