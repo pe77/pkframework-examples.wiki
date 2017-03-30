@@ -9,8 +9,9 @@ How it works?
 // Menu.ts
 
 // when press the key...
-if (this.spaceBarKey.isDown)
-    this.transition.change('Main');  // change to main state (somenthing like game first stage or options state)
+this.spaceBarKey.onDown.add(()=>{
+    this.transition.change('Main'); // change to state Main
+}, this);
 ```
 
 
@@ -18,9 +19,9 @@ if (this.spaceBarKey.isDown)
 // Main.ts
 
 // when press the key...
-if (this.enterKey.isDown)
+this.enterKey.onDown.add(()=>{
     this.transition.change('Menu', 1111, 'text', {a:true, b:[1, 2]});  // return with some foo/bar args
-//
+}, this);
 ```
 
 You can get these parameters *here*
