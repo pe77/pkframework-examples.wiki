@@ -19,3 +19,5 @@ Basically the client downloads the project, installs the dependencies, assets an
 ![](http://i.imgur.com/8D35QeR.png)
 
 To see how each example works, look at the list in the side menu. 🙃
+
+[\>\>Basic Sample](https://github.com/pe77/pkframework-examples/wiki/Example-Basic)
