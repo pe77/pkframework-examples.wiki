@@ -20,4 +20,4 @@ Basically the client downloads the project, installs the dependencies, assets an
 
 To see how each example works, look at the list in the side menu. 🙃
 
-[\>\>Basic Sample](https://github.com/pe77/pkframework-examples/wiki/Example-Basic)
+[\>\>Basic](https://github.com/pe77/pkframework-examples/wiki/Example-Basic)
