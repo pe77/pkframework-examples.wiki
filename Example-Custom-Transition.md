@@ -75,13 +75,13 @@ this.event.dispatch(Pk.E.OnTransitionEndEnd);
 
 ### Using/Call your custom transition
 
-```
+```javascript
 // Main.ts and Menu.ts
 
 // create a custom transition effect
 // states/transitions/CustomTransition.ts
 this.transition.transitionAnimation = new GameBase.CustomTransition.Alpha(this.game);
-```javascript
+```
 
 
 
